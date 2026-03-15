@@ -1,6 +1,6 @@
-# Human Activity Recognition using BiLSTM
+# Terrain Recognition using BiLSTM
 
-A Bidirectional LSTM model that classifies human activities from accelerometer and gyroscope sensor data. The model recognizes four activities walking, going downstairs, going upstairs, and walking on grass achieving **93% test accuracy**.
+A Bidirectional LSTM model that classifies terrain of human activity from accelerometer and gyroscope sensor data. The model recognizes four activities walking, going downstairs, going upstairs, and walking on grass achieving **93% test accuracy**.
 
 ## Overview
 
